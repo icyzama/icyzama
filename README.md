@@ -2,43 +2,50 @@
 
 <p align="center"><a href="https://portfolio-icyzamas-projects.vercel.app/"><img src="https://readme-typing-svg.demolab.com?font=Archivo+Black&size=22&duration=2800&pause=900&color=FF5A36&center=true&vCenter=true&width=620&lines=Turning+concepts+into+AI+apps+%F0%9F%9A%80;Building+with+React%2C+TypeScript+%26+AI;IT+Intern+%40+Upturn+Business+Solutions;Open+for+freelance+projects+%F0%9F%92%BC" alt="Turning concepts into AI apps. Building with React, TypeScript and AI. IT Intern at Upturn Business Solutions. Open for freelance projects." /></a></p>
 
-<h3 align="center">Web developer and fourth-year IT student building web apps with React, TypeScript, and AI, and moving into DevOps and the cloud. I love turning rough ideas into useful products, and learning by building them.</h3>
+<p align="center"><a href="https://portfolio-icyzamas-projects.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-FFE600?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio" /></a> <a href="https://linkedin.com/in/reynaldquijano/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> <a href="https://portfolio-icyzamas-projects.vercel.app/services"><img src="https://img.shields.io/badge/Hire%20me-FF5A36?style=for-the-badge&logo=rocket&logoColor=white" alt="Hire me for freelance projects" /></a> <a href="https://instagram.com/reyquiemm"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a><br /><img src="https://komarev.com/ghpvc/?username=icyzama&label=Profile%20views&color=0e75b6&style=flat" alt="icyzama" /></p>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=icyzama&label=Profile%20views&color=0e75b6&style=flat" alt="icyzama" /> </p>
+<p align="center"><b>Web developer and fourth-year IT student</b> building with React, TypeScript, and AI, and moving into DevOps and the cloud.</p>
 
-<p align="center"><a href="https://portfolio-icyzamas-projects.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-FFE600?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio" /></a> <a href="https://linkedin.com/in/reynaldquijano/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> <a href="https://portfolio-icyzamas-projects.vercel.app/services"><img src="https://img.shields.io/badge/Hire%20me-FF5A36?style=for-the-badge&logo=rocket&logoColor=white" alt="Hire me for freelance projects" /></a></p>
+### 👋 Quick look
 
-### 💼 Experience
-
-- 🔭 **IT Intern @ Upturn Business Solutions** (Nov 2026 – Present): developing and maintaining an internal end-of-day reporting system. Rebuilt 30 pages in React and TypeScript on Laravel and PostgreSQL, refreshed the design, and strengthened security.
-- 🧪 **Full Stack Developer Intern @ NexVision Innovations** (Sep – Dec 2026): a 300-hour voluntary internship. Built and fixed NexCRM features, and tested NexHRIS manually and with Playwright, reporting 350+ issues across both products.
+- 🔭 **Now:** IT Intern @ Upturn Business Solutions, developing and maintaining an internal reporting system
+- 🧪 **Before:** Full Stack Developer Intern @ NexVision Innovations, with 350+ issues reported across two products
+- 🎓 **Studying:** BS Information Technology @ NU Manila, graduating September 2027
+- 💡 **Open for freelance projects:** websites, web apps, and dashboards. [Let's talk →](https://portfolio-icyzamas-projects.vercel.app/services)
 
 ### 🚀 Featured projects
 
-- 🎨 **[Mood for Thought](https://github.com/icyzama/mood-for-thought)**: turns a rough idea into three creative directions to compare, refine, and grow into a moodboard. Built with Next.js and the OpenAI API.
-- 🌊 **[SmartFlood](https://github.com/wendev27/SmartFlood-V4)**: capstone project for AI-optimized relief allocation with near-real-time flood monitoring.
-- 🏆 **[Kuryentech](https://github.com/0CottonBuds/KuryenTech)**: a household energy tracker that placed **Top 15 nationally** at a hackathon.
-- 👨‍💻 See everything at **[my portfolio](https://portfolio-icyzamas-projects.vercel.app/)**
+- 🎨 **[Mood for Thought](https://github.com/icyzama/mood-for-thought)**: AI that turns a rough idea into creative directions and a moodboard
+- 🌊 **[SmartFlood](https://github.com/wendev27/SmartFlood-V4)**: capstone for AI-optimized flood relief and monitoring
+- 🏆 **[Kuryentech](https://github.com/0CottonBuds/KuryenTech)**: household energy tracker, **Top 15 nationally** at a hackathon
 
-### ☁️ Community
+<details>
+<summary><b>📖 More about me</b> (experience, community, contact)</summary>
+
+#### 💼 Experience
+
+- **IT Intern @ Upturn Business Solutions** (Nov 2026 – Present): rebuilt 30 pages in React and TypeScript on Laravel and PostgreSQL, refreshed the design, and strengthened security.
+- **Full Stack Developer Intern @ NexVision Innovations** (Sep – Dec 2026): a 300-hour voluntary internship. Built and fixed NexCRM features, and tested NexHRIS manually and with Playwright.
+
+#### ☁️ Community
 
 - 📣 **Director for Marketing**, AWS Student User Group Philippines
 - 🤝 Previously led AWS Learning Club – Legarda: a 90+ member community, with 5+ workshops for 80+ participants
 
-### ⚡ About me
+#### ⚡ Also
 
-- 🎓 BS Information Technology @ National University – Manila, graduating September 2027
 - 🌱 Currently learning **AI, DevOps, and Cloud Computing**
-- 💡 **Open for freelance projects**: business websites, full-stack web apps, and custom dashboards. [Let's talk](https://portfolio-icyzamas-projects.vercel.app/services)
+- 👨‍💻 Everything I've built is on **[my portfolio](https://portfolio-icyzamas-projects.vercel.app/)**
 - 📫 Reach me at **quijanorrq@gmail.com**
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/reynaldquijano/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="reynaldquijano/" height="30" width="40" /></a>
-<a href="https://instagram.com/reyquiemm" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="reyquiemm" height="30" width="40" /></a>
-</p>
+</details>
 
-<h3 align="left">Languages and Tools:</h3>
+### 🛠️ Tech stack
+
+<p align="left"><img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,nodejs,express,laravel,postgres,mongodb,supabase,docker,aws,vercel,githubactions,figma&perline=8" alt="TypeScript, JavaScript, React, Next.js, Tailwind, Node.js, Express, Laravel, PostgreSQL, MongoDB, Supabase, Docker, AWS, Vercel, GitHub Actions, Figma" /></p>
+
+<details>
+<summary><b>See all tools</b></summary>
 
 <p align="left"><b>💬 Languages</b><br /><img src="https://skillicons.dev/icons?i=ts,js,php,dart,python&perline=10" alt="ts, js, php, dart, python" /></p>
 <p align="left"><b>🎨 Frontend</b><br /><img src="https://skillicons.dev/icons?i=react,nextjs,flutter,html,css,sass,tailwind,vite&perline=10" alt="react, nextjs, flutter, html, css, sass, tailwind, vite" /></p>
@@ -49,11 +56,12 @@
 <p align="left"><b>🗄️ Databases</b><br /><img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,supabase&perline=10" alt="postgres, mysql, mongodb, supabase" /></p>
 <p align="left"><b>✏️ Design & Tools</b><br /><img src="https://skillicons.dev/icons?i=figma,ps,git,github&perline=10" alt="figma, ps, git, github" /> <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" alt="Canva" height="36" /></p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=icyzama&show_icons=true&locale=en&layout=compact" alt="icyzama" /></p>
+</details>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=icyzama&show_icons=true&locale=en" alt="icyzama" /></p>
+### 📊 Stats
 
-<p><img align="center" src="https://streak-stats.demolab.com/?user=icyzama&ring=FF5A36&fire=FF5A36&currStreakLabel=FF5A36" alt="icyzama" /></p>
+<p align="left"><img src="https://github-readme-stats.vercel.app/api?username=icyzama&show_icons=true&locale=en" alt="GitHub stats" height="165" /> <img src="https://github-readme-stats.vercel.app/api/top-langs?username=icyzama&show_icons=true&locale=en&layout=compact" alt="Most used languages" height="165" /></p>
+<p align="left"><img src="https://streak-stats.demolab.com/?user=icyzama&ring=FF5A36&fire=FF5A36&currStreakLabel=FF5A36" alt="Contribution streak" height="165" /></p>
 
 <h3 align="left">My contributions, eaten by a snake 🐍</h3>
 <picture>
