@@ -1,9 +1,12 @@
-<h1 align="center">Hi 👋, I'm Reynald!</h1>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF5A36,100:FFE600&height=190&section=header&text=Hi%2C%20I%27m%20Reynald!%20%F0%9F%91%8B&fontSize=46&fontColor=0f0f0f&fontAlignY=38&desc=Web%20Developer%20%C2%B7%20AI%20%C2%B7%20DevOps&descSize=18&descAlignY=60&animation=fadeIn" alt="Hi, I'm Reynald! Web Developer, AI, DevOps" width="100%" /></p>
+
+<p align="center"><a href="https://portfolio-icyzamas-projects.vercel.app/"><img src="https://readme-typing-svg.demolab.com?font=Archivo+Black&size=22&duration=2800&pause=900&color=FF5A36&center=true&vCenter=true&width=620&lines=Turning+concepts+into+AI+apps+%F0%9F%9A%80;Building+with+React%2C+TypeScript+%26+AI;IT+Intern+%40+Upturn+Business+Solutions;Open+for+freelance+projects+%F0%9F%92%BC" alt="Turning concepts into AI apps. Building with React, TypeScript and AI. IT Intern at Upturn Business Solutions. Open for freelance projects." /></a></p>
+
 <h3 align="center">Web developer and fourth-year IT student building web apps with React, TypeScript, and AI, and moving into DevOps and the cloud. I love turning rough ideas into useful products, and learning by building them.</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=icyzama&label=Profile%20views&color=0e75b6&style=flat" alt="icyzama" /> </p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=icyzama" alt="icyzama" /></a> </p>
+<p align="center"><a href="https://portfolio-icyzamas-projects.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-FFE600?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio" /></a> <a href="https://linkedin.com/in/reynaldquijano/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> <a href="https://portfolio-icyzamas-projects.vercel.app/services"><img src="https://img.shields.io/badge/Hire%20me-FF5A36?style=for-the-badge&logo=rocket&logoColor=white" alt="Hire me for freelance projects" /></a></p>
 
 ### 💼 Experience
 
@@ -42,4 +45,12 @@
 
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=icyzama&show_icons=true&locale=en" alt="icyzama" /></p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=icyzama&" alt="icyzama" /></p>
+<p><img align="center" src="https://streak-stats.demolab.com/?user=icyzama&ring=FF5A36&fire=FF5A36&currStreakLabel=FF5A36" alt="icyzama" /></p>
+
+<h3 align="left">My contributions, eaten by a snake 🐍</h3>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/icyzama/icyzama/output/snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/icyzama/icyzama/output/snake.svg" alt="A snake eating my GitHub contribution squares" width="100%" />
+</picture>
+
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFE600,100:FF5A36&height=110&section=footer" alt="" width="100%" /></p>
