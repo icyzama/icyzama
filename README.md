@@ -1,15 +1,33 @@
 <h1 align="center">Hi 👋, I'm Reynald!</h1>
-<h3 align="center">I'm passionate about innovation and research, with a strong interest in the technology field. I am fond of refining my skills and experience — constantly seeking opportunities to grow and expand my knowledge to exceed my capabilities and potentials as a tech enthusiast.</h3>
+<h3 align="center">Web developer and fourth-year IT student building web apps with React, TypeScript, and AI, and moving into DevOps and the cloud. I love turning rough ideas into useful products, and learning by building them.</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=icyzama&label=Profile%20views&color=0e75b6&style=flat" alt="icyzama" /> </p>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=icyzama" alt="icyzama" /></a> </p>
 
-- 🌱 I’m currently learning **Cloud Computing and Software Engineering**
+### 💼 Experience
 
-- 👨‍💻 All of my projects are available at [https://portfolio-icyzamas-projects.vercel.app/](https://portfolio-icyzamas-projects.vercel.app/)
+- 🔭 **IT Intern @ Upturn Business Solutions** (Nov 2026 – Present): developing and maintaining an internal end-of-day reporting system. Rebuilt 30 pages in React and TypeScript on Laravel and PostgreSQL, refreshed the design, and strengthened security.
+- 🧪 **Full Stack Developer Intern @ NexVision Innovations** (Sep – Dec 2026): a 300-hour voluntary internship. Built and fixed NexCRM features, and tested NexHRIS manually and with Playwright, reporting 350+ issues across both products.
 
-- 📫 How to reach me **quijanorrq@gmail.com**
+### 🚀 Featured projects
+
+- 🎨 **[Mood for Thought](https://github.com/icyzama/mood-for-thought)**: turns a rough idea into three creative directions to compare, refine, and grow into a moodboard. Built with Next.js and the OpenAI API.
+- 🌊 **[SmartFlood](https://github.com/wendev27/SmartFlood-V4)**: capstone project for AI-optimized relief allocation with near-real-time flood monitoring.
+- 🏆 **[Kuryentech](https://github.com/0CottonBuds/KuryenTech)**: a household energy tracker that placed **Top 15 nationally** at a hackathon.
+- 👨‍💻 See everything at **[my portfolio](https://portfolio-icyzamas-projects.vercel.app/)**
+
+### ☁️ Community
+
+- 📣 **Director for Marketing**, AWS Student User Group Philippines
+- 🤝 Previously led AWS Learning Club – Legarda: a 90+ member community, with 5+ workshops for 80+ participants
+
+### ⚡ About me
+
+- 🎓 BS Information Technology @ National University – Manila, graduating September 2027
+- 🌱 Currently learning **AI, DevOps, and Cloud Computing**
+- 💡 **Open for freelance projects**: business websites, full-stack web apps, and custom dashboards. [Let's talk](https://portfolio-icyzamas-projects.vercel.app/services)
+- 📫 Reach me at **quijanorrq@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
